@@ -1,0 +1,14 @@
+# Core (generation, planning, training)
+torch
+diffusers>=0.42.0        # QwenImage21Pipeline, SanaPipeline, ErnieImagePipeline
+transformers
+accelerate
+peft>=0.21
+safetensors
+huggingface_hub
+Pillow
+# VLM inference for verification / localisation / transcription
+vllm==0.35.0            # pins the matching torch; an unpinned vllm makes pip backtrack to source builds
+# Fast Gated DeltaNet kernels for the Qwen3.8 planner / judge (installed by default; remove if they fail to build)
+flash-linear-attention
+einops
