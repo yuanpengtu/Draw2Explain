@@ -5,6 +5,7 @@
 [Yuanpeng Tu](https://yuanpengtu.github.io/) &nbsp;·&nbsp; The University of Hong Kong
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1f72ff?style=flat-square)](https://yuanpengtu.github.io/draw2explain/)
+[![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-Draw2Explain-ffc107?style=flat-square)](https://huggingface.co/datasets/Tuyuanpeng/Draw2Explain)
 [![Supplementary](https://img.shields.io/badge/Supplementary-PDF-b31b1b?style=flat-square)](supplementary.pdf)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
@@ -14,7 +15,8 @@
 
 ## 🔥 News
 
-- **[2026/12]** Code, benchmark prompts and contracts, and supplementary material are released.
+- **[2026/12]** Code, benchmark prompts and contracts, generated examples and supplementary material are released.
+- **[2026/12]** The Draw2Explain corpus is released on Hugging Face: [🤗 Tuyuanpeng/Draw2Explain](https://huggingface.co/datasets/Tuyuanpeng/Draw2Explain).
 
 ## 💡 TL;DR
 
@@ -40,6 +42,10 @@ A benchmark that checks whether a generated engineering plate shows the right hi
 
 <p align="center"><img src="assets/s_tune.webp" width="100%"></p>
 <p align="center"><sub><b>D2E adapter on Sana-1.6B:</b> same requests, seed, and sampler. Lettered by StructPlan (middle) or by the model itself (bottom).</sub></p>
+
+## 🖼️ Generated examples
+
+[`examples/draw2explain_generated_examples.zip`](examples/draw2explain_generated_examples.zip) (13 MB) holds 56 benchmark plates, eight requests for each of seven generators (Qwen-Image 2.1, MOSS-Image, ERNIE-Image, UniGen-1.5 7B, Lumina-Image 2.0, PixArt-Σ, Sana-1.6B), each as the generator's own output and as the StructPlan output with the same request and seed; `index.csv` lists the pairs.
 
 ## 📦 What is in this repository
 
@@ -78,7 +84,7 @@ The benchmark has two tracks:
 - The scorer recognises both suites by fingerprint.
 - Reference images are **not included**. Generators never see them and scoring does not use them. Each record keeps the public source in `source_id` (`commons:<page id>` on Wikimedia Commons, `loc:<id>` at the Library of Congress, `nasa:<id>`, `wellcome:<id>`, `internet_archive:<item>:n<page>`, `uspto_patent:<number>:...`, `openverse:<id>`) and the file's `reference_image_sha256`. `reference_image_path` is the file name we used locally.
 - The 12 `canonical_stress` requests have no source by design.
-- The corpus webdataset shards and the annotations are not public yet; they will be linked here when released. Point `--data-dir` / `--data-root` or `$D2E_CORPUS_DIR` at a local copy.
+- The corpus webdataset shards and annotations are on Hugging Face: [Tuyuanpeng/Draw2Explain](https://huggingface.co/datasets/Tuyuanpeng/Draw2Explain). Point `--data-dir` / `--data-root` or `$D2E_CORPUS_DIR` at a local copy.
 
 ## Layout
 
@@ -160,13 +166,6 @@ The rows differ in how they were built:
 - **MOSS-Image + StructPlan** is the plan-as-layout run above.
 
 The exact settings of every reported run are in the paper and supplement.
-
-## Not included
-
-- the corpus crawling, screening and rights-review tooling
-- the human-study blinding and agreement tools: the optional `--agreement-report`, `--blinding-binding` and `--official` checks of `score_benchmark.py` need them
-- model weights, logs and generated images
-- the corpus shards and annotations (to be linked here when released)
 
 ## License
 
