@@ -6,6 +6,7 @@
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1f72ff?style=flat-square)](https://yuanpengtu.github.io/draw2explain/)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-Draw2Explain-ffc107?style=flat-square)](https://huggingface.co/datasets/Tuyuanpeng/Draw2Explain)
+[![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-D2E%20adapter-ffc107?style=flat-square)](https://huggingface.co/Tuyuanpeng/Draw2ExplainModel)
 [![Supplementary](https://img.shields.io/badge/Supplementary-PDF-b31b1b?style=flat-square)](supplementary.pdf)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
@@ -15,7 +16,7 @@
 
 ## 🔥 News
 
-- **[2026/12]** Code, benchmark prompts and contracts, generated examples and supplementary material are released.
+- **[2026/12]** Code, benchmark prompts and contracts, the D2E adapter ([🤗 Tuyuanpeng/Draw2ExplainModel](https://huggingface.co/Tuyuanpeng/Draw2ExplainModel)), generated examples and supplementary material are released.
 - **[2026/12]** The Draw2Explain corpus is released on Hugging Face: [🤗 Tuyuanpeng/Draw2Explain](https://huggingface.co/datasets/Tuyuanpeng/Draw2Explain).
 
 ## 💡 TL;DR
@@ -54,7 +55,7 @@ Code for **Draw2Explain: Can Image Generators Explain How Machines Work?** The r
 - the Draw2Explain benchmark prompts and contracts
 - StructScore, the contract-based metric, with its repaired VLM-judge protocol
 - StructPlan, the training-free plan → draw → verify → letter method
-- the D2E adapter training code
+- the D2E adapter training code (the trained adapter for Sana-1.6B is on [Hugging Face](https://huggingface.co/Tuyuanpeng/Draw2ExplainModel))
 - the scripts behind the paper's tables
 
 ## Install
