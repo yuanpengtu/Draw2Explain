@@ -1,8 +1,47 @@
+<div align="center">
+
 # Draw2Explain: Can Image Generators Explain How Machines Work?
 
-Yuanpeng Tu · The University of Hong Kong
+[Yuanpeng Tu](https://yuanpengtu.github.io/) &nbsp;·&nbsp; The University of Hong Kong
 
-[Project page](https://yuanpengtu.github.io/draw2explain/) · [Supplementary material](supplementary.pdf)
+[![Project Page](https://img.shields.io/badge/Project-Page-1f72ff?style=flat-square)](https://yuanpengtu.github.io/draw2explain/)
+[![Supplementary](https://img.shields.io/badge/Supplementary-PDF-b31b1b?style=flat-square)](supplementary.pdf)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
+</div>
+
+<p align="center"><img src="assets/fig1_teaser.webp" width="100%"></p>
+
+## 🔥 News
+
+- **[2026/12]** Code, benchmark prompts and contracts, and supplementary material are released.
+
+## 💡 TL;DR
+
+A benchmark that checks whether a generated engineering plate shows the right hidden parts, connections and labels, and **StructPlan**, a plug-and-play framework that plans the structure, lets any generator draw, and letters the plate. Once a generator can draw the device, **lettering, not drawing, becomes the bottleneck**.
+
+## 📊 Results at a glance
+
+| Corpus | Benchmark | StructPlan (training-free) | D2E adapter |
+|:---:|:---:|:---:|:---:|
+| **151,761** engineering illustrations, provenance-tracked | **312** requests with structural contracts, scored by StructScore | improves **all 7** generators that cannot letter, by up to **+20.7** | **+46.2** StructScore for Sana-1.6B (drawing only) |
+
+- **StructScore** gates on the object before weighing ten contract dimensions; auditing its automated judge, we find and repair a validator flaw that silently scores label-rich plates as zero.
+- **StructPlan** works with open and API-only models and outperforms test-time search, reinforcement learning and instruction editing, while standard metrics such as CLIPScore miss these gains.
+- A blinded **human study** confirms both the benchmark ranking and the gains.
+
+## 🧭 Method: plan → draw → verify → letter
+
+<p align="center"><img src="assets/fig5_method.webp" width="100%"></p>
+<p align="center"><sub>StructPlan on one request: plan, draw, verify, and letter, with the real intermediate outputs.</sub></p>
+
+<p align="center"><img src="assets/fig7_plugin.webp" width="100%"></p>
+<p align="center"><sub><b>One framework, four generators:</b> same requests and seeds; misspelled, garbled, or missing labels become exact callouts.</sub></p>
+
+<p align="center"><img src="assets/s_tune.webp" width="100%"></p>
+<p align="center"><sub><b>D2E adapter on Sana-1.6B:</b> same requests, seed, and sampler. Lettered by StructPlan (middle) or by the model itself (bottom).</sub></p>
+
+## 📦 What is in this repository
 
 Code for **Draw2Explain: Can Image Generators Explain How Machines Work?** The repository contains:
 
