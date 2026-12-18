@@ -4,6 +4,7 @@
 
 [Yuanpeng Tu](https://yuanpengtu.github.io/) &nbsp;·&nbsp; The University of Hong Kong
 
+[![Paper](https://img.shields.io/badge/Paper-ResearchGate-00ccbb?style=flat-square)](https://www.researchgate.net/publication/419432893_Draw2Explain_Can_Image_Generators_Explain_How_Machines_Work)
 [![Project Page](https://img.shields.io/badge/Project-Page-1f72ff?style=flat-square)](https://yuanpengtu.github.io/draw2explain/)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-Draw2Explain-ffc107?style=flat-square)](https://huggingface.co/datasets/Tuyuanpeng/Draw2Explain)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-D2E%20adapter-ffc107?style=flat-square)](https://huggingface.co/Tuyuanpeng/Draw2ExplainModel)
@@ -16,6 +17,7 @@
 
 ## 🔥 News
 
+- **[2026/12]** The paper is available on [ResearchGate](https://www.researchgate.net/publication/419432893_Draw2Explain_Can_Image_Generators_Explain_How_Machines_Work).
 - **[2026/12]** Code, benchmark prompts and contracts, the D2E adapter ([🤗 Tuyuanpeng/Draw2ExplainModel](https://huggingface.co/Tuyuanpeng/Draw2ExplainModel)), generated examples and supplementary material are released.
 - **[2026/12]** The Draw2Explain corpus is released on Hugging Face: [🤗 Tuyuanpeng/Draw2Explain](https://huggingface.co/datasets/Tuyuanpeng/Draw2Explain).
 
@@ -178,6 +180,7 @@ MIT (see `LICENSE`).
 @misc{tu2026draw2explain,
   title   = {Draw2Explain: Can Image Generators Explain How Machines Work?},
   author  = {Tu, Yuanpeng},
-  year    = {2026}
+  year    = {2026},
+  url     = {https://www.researchgate.net/publication/419432893_Draw2Explain_Can_Image_Generators_Explain_How_Machines_Work}
 }
 ```
